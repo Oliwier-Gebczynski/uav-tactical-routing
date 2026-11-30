@@ -530,6 +530,18 @@ Istotnym kierunkiem rozwoju systemów bezzałogowych jest zwiększanie stopnia i
 
 Planowanie ruchu bezzałogowych statków powietrznych stanowi złożone zagadnienie badawcze, które obejmuje elementy robotyki, informatyki, matematyki stosowaniej oraz teorii optymalizacji. Problem planowania trasy sprowadza się do wyznaczenia drogi pomiędzy punktem początkowym, a punktem docelowym. W praktyce konieczne jest jednak uwzględnienie dodatkowych czynników, takich jak występowanie przeszkód terenowych, ograniczenia przestrzenne, techniczne możliwości bezzałogowego statku powietrznego oraz czas realizacji misji.
 
+Biorąc pod uwagę te względy to najmniejsza długość drogi nie zawsze stanowi rozwiązanie optymalne z punktu widzenia wszytskich przyjętych kryteriów. Ocena jakości wyznaczonej trasy wymaga szerokej analizy czynników wpływających na bezpieczeństwo i optymalizację trajektorii lotu powietrznych statków bezzałogowych. Najbardziej sprzyjające rozwiązanie stanowi kompromis pomiędzy poszczególnymi kryteriami oceny.
+
+Szczególnym przypadkiem problemu planowania ruchu jest wyznaczenie trasy w środowisku, w którym występują dodatkowe źródła zagrożeń. Charakteryzuje sie ono niejednorodnością przestrzenną, wynikającą z obecności obszarów o dodatkowym poziomie ryzyka. W przeciwieństwie do klaszycznego problemu omijania przeszkód, w którym przestrzeń jest dzielona najczęściej na obszary dostępne i niedostępne, model środowiska zagrożeń może uwzględniać też obszary warunkowo dostępne, których właściwości wplywają na ocenę jakości uzyskanego rozwiązania. 
+
+Kluczowym elementem procesu planowania jest sposób reprezentacji środowiska. Istnieje wiele sposobów ujęcia problemu przestrzeni do analizy kosztu trasy, może zostać przedstawiona między innymi w postaci grafu, siatki dyskretnej, zbioru punktów lub modelu ciągłego. Każdy z wymienionych sposobów reprezentacji Charakteryzuje się odmiennymi właściwościami, które wpływają na złożoności obliczeniową problemu, możliowść zastosowania poszczególnych algorytmów oraz dokładność odwzorowania środowiska.
+
+Jednym ze sposobów numerycznego opisu przestrzeni jest wykorzystanie map kosztów, przypisujących poszczególnym elementom środowiska określone wartości liczbowe. Liczby te reprezentują właściwości terenu, ograniczenia przestrzenne oraz inne czynniki uwzględniane podczas ocen rozwiązania. Ten rodzaj reprezentacji umożliwia sprowadzenie problemu planowania do poszukiwania rozwiązania minimalizującego przyjętą funkcję celu.
+
+Wraz ze wzrostem rozmiaru analizowanego środowiska oraz liczby uwzględnianych kryteriów zwiększa się liczba potencjalnych rozwiązań. W zależności od przyjętej reprezentacji i ograniczeń problemu dokładne przeszukiwanie przestrzeni rozwiązań może wymagać znacznych zasobów obliceniowych. Powstaje zatem potrzeba stosowania metod umożliwiających efektywne poszukiwanie rozwiązań przy ograniczonym czasie obliczeniowym. 
+
+
+
 % TODO
 \chapter{[Tytuł rozdziału]}  % Analiza tematu
 % 
