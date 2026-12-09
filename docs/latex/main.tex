@@ -524,9 +524,9 @@ escapeinside={@*}{*@},%
 %\item zwięzła charakterystyka rozdziałów 
 %\end{itemize}
 
-Rozwój technologii cyfrowych przyczynił się do częstszego wykorzystania bezzałogowych statków powietrznych (ang. Unmanned Aerial Vehicle, UAV) w wielu obszarach działalności człowieka. Postęp w dziedzinach nawigacji, technik przetwarzania danych oraz metod sztucznej inteligencji umożliwia tworzenie bardziej zaawansowanych systemów autonomicznych, bez bezpośredniego udziału operatora w procesie wykonywania misji. Współczesne bezzałogowe statki powietrzne znajdują zastosowanie w sektorze cywilnym, jak i wojskowym. Głownie wykonywane są misję np. monitorowania infrastruktury technicznej, działań poszukiwawczo-ratowniczych, rolnictwie precezyjnym, kartografii oraz różnych zadaniach obserwacyjnych.
+Rozwój technologii cyfrowych przyczynił się do częstszego wykorzystania bezzałogowych statków powietrznych (ang. Unmanned Aerial Vehicle, UAV) w wielu obszarach działalności człowieka. Postęp w dziedzinach nawigacji, technik przetwarzania danych oraz metod sztucznej inteligencji umożliwia tworzenie bardziej zaawansowanych systemów autonomicznych, bez bezpośredniego udziału operatora w procesie wykonywania misji. Współczesne bezzałogowe statki powietrzne znajdują zastosowanie w sektorze cywilnym, jak i wojskowym. Głownie wykonywane są misję np. monitorowania infrastruktury technicznej, działań poszukiwawczo-ratowniczych, rolnictwie precezyjnym, kartografii oraz różnych zadaniach obserwacyjnych. ~\cite{shakhatreh2019}
 
-Bezzałogowe statki powietrzne stanowią zróżnicowaną grupę platform latających, którem można klasyfikować ze względu na ich konstrukcję, masę, rodzaj napędu, zasięg, czas lotu oraz przeznaczenie. Poniższa praca będzie się odnosić do konstrukcji wielowirnikowej, która wyróżnia się możliowścią pionowego startu i lądowania, wykonania zawisu oraz dużą manewrowością. Największym jej ogranizceniem technicznym jest dostępny zapas energii. Wielowirnikowiec wytwarza siłę nośną jedynie za pomocą łopat zamocowanych do silników, w przeciwieństwie do płatowców w których tworzenie siły nośnej można przenieść w pewnym stopniu lub w całości na skrzydła. 
+Bezzałogowe statki powietrzne stanowią zróżnicowaną grupę platform latających, którem można klasyfikować ze względu na ich konstrukcję, masę, rodzaj napędu, zasięg, czas lotu oraz przeznaczenie. ~\cite{shakhatreh2019} Poniższa praca będzie się odnosić do konstrukcji wielowirnikowej, która wyróżnia się możliowścią pionowego startu i lądowania, wykonania zawisu oraz dużą manewrowością. Największym jej ogranizceniem technicznym jest dostępny zapas energii. Wielowirnikowiec wytwarza siłę nośną jedynie za pomocą łopat zamocowanych do silników, w przeciwieństwie do płatowców w których tworzenie siły nośnej można przenieść w pewnym stopniu lub w całości na skrzydła. ~\cite{stolaroff2018}
 
 W przypadku BSP zwiększa się liczba możliwych realizacji misji, w odróżnieniu do naziemnych systemów mobilnych poruszających się w przestrzeni dwuwymiarowej. Dodatkowe znaczenie ma ukształtowanie terenu oraz występowanie infrastruktury naziemnej.
 
@@ -540,15 +540,21 @@ Szczególnym przypadkiem problemu planowania ruchu jest wyznaczenie trasy w śro
 
 Na potrzeby analizy problemu planowania można wyróżnić zagrożenia o charakterze pasywnym oraz aktywnym. Do pasywnych można zaliczyć przeszkody terenowe takie jak: zabudowę, elementy infrastruktury technicznej oraz ukształtownie terenu. Czynniki te wynikają przede wszystkim z fizycznych właściwości otoczenia. Zagrożenia aktywne związane są natomiast z działaniem systemów technicznych lub innych uczestników środowiska, których funkcjonowanie może wpływać na przebieg realizowanej operacji. Obejmują one systemy monitorowania przestrzeni powietrznej, źródła zakłóceń elektromagnetycznych oraz inne elementy infrastruktuty oddziałujące na funkcjonowanie systemów bezzałogowych.
 
+Współcześnie istnieje wiele sposobów na monitorowanie przestrzeni powietrznej, jendym z nich są urządzenia radiolokacyjne, określane również jako radary (ang Radio Detection and Ranging). Technologia radiolokacyjna znajduje zastosowanie miedzy innymi w kontroli ruchu lotniczego, meteorogii, ochronie infrastruktury krytycznej oraz systemach nadzrou przestrzeni powietrznej.
+
+System klaszycznego radaru polega na emisji fal elektromagnetycznych oraz analizie sygnałów odbitych od obiektów znajdujących się w obserwowanej przestrzeni. W przypadku radarów wtórnych proces pozyskiwania informacji odbywa się natychmiast z wykorzystaniem współpracy z urządzeniami pokładowymi statków powietrznych. ~\cite{faaRadar}
+
+Z punktu widzenia modelowania komputerowego szczegółowe odwzorowanie procesów radiolokacyjnych stanowi odrębne, złożone zagadnienie badawcze, wymagające wiedzy z zakresu elektromagnetycznemu, propagacji fal oraz przetwarzania sygnału. W przypadku badań skoncentrowanych na analizie algorytmów optymalizacji uzasadnione jest wykorzystanie abstrakcyjnych modeli numerycznych, które nie odwzorowują bezpośrednio działania rzeczywistych urządzeń radiolokacyjnych.
+
 Kluczowym elementem procesu planowania jest sposób reprezentacji środowiska. Istnieje wiele sposobów ujęcia problemu przestrzeni do analizy kosztu trasy, może zostać przedstawiona między innymi w postaci grafu, siatki dyskretnej, zbioru punktów lub modelu ciągłego. Każdy z wymienionych sposobów reprezentacji Charakteryzuje się odmiennymi właściwościami, które wpływają na złożoności obliczeniową problemu, możliowść zastosowania poszczególnych algorytmów oraz dokładność odwzorowania środowiska.
 
-Jednym ze sposobów numerycznego opisu przestrzeni jest wykorzystanie map kosztów, przypisujących poszczególnym elementom środowiska określone wartości liczbowe. Liczby te reprezentują właściwości terenu, ograniczenia przestrzenne oraz inne czynniki uwzględniane podczas ocen rozwiązania. Ten rodzaj reprezentacji umożliwia sprowadzenie problemu planowania do poszukiwania rozwiązania minimalizującego przyjętą funkcję celu.
+Jednym ze sposobów numerycznego opisu przestrzeni jest wykorzystanie map kosztów, przypisujących poszczególnym elementom środowiska określone wartości liczbowe.~\cite{ferguson2006} Liczby te reprezentują właściwości terenu, ograniczenia przestrzenne oraz inne czynniki uwzględniane podczas ocen rozwiązania. Ten rodzaj reprezentacji umożliwia sprowadzenie problemu planowania do poszukiwania rozwiązania minimalizującego przyjętą funkcję celu. ~\cite{primatesta2020}
 
 Wraz ze wzrostem rozmiaru analizowanego środowiska oraz liczby uwzględnianych kryteriów zwiększa się liczba potencjalnych rozwiązań. W zależności od przyjętej reprezentacji i ograniczeń problemu dokładne przeszukiwanie przestrzeni rozwiązań może wymagać znacznych zasobów obliceniowych. Powstaje zatem potrzeba stosowania metod umożliwiających efektywne poszukiwanie rozwiązań przy ograniczonym czasie obliczeniowym. 
 
-W literature naukowej przedstawione jest wiele metod do rozwiązywania problemów ruchu. Obejmują one klasyczne algorytmu grafowe, metody przeszukiwania heurestycznego, algorytmy próbkowania przestrzeni, metody optymalizacji matematycznej otaz algorytmy metaheurystyczne. Poszczególne podejścia różnią się spodobem reprezentacji problemu, mechanizmem przeszukiwania przestrzeni rozwiązań, wymaganiami obliczeniowymi oraz właściwościami otrzymywanych rezultatów.
+W literature naukowej przedstawione jest wiele metod do rozwiązywania problemów ruchu. ~\cite{lavalle2006} Obejmują one klasyczne algorytmu grafowe, metody przeszukiwania heurestycznego, algorytmy próbkowania przestrzeni, metody optymalizacji matematycznej otaz algorytmy metaheurystyczne. Poszczególne podejścia różnią się spodobem reprezentacji problemu, mechanizmem przeszukiwania przestrzeni rozwiązań, wymaganiami obliczeniowymi oraz właściwościami otrzymywanych rezultatów.
 
-Ważnym aspektem badań nad metodami planowania jest również ocena ich właściwości w zależności od charakterystyki analizowanego problemu. Rozmiar środowiska, jego struktury przestrzennej oraz przyjętych ograniczeń mogą wpływać na uzyskane wyniki planowania. W przypadku metod stochastycznych dodatkowym czynnikiem wpływającym na rezultaty jest losowy charakter procesu przeszukiwania rozwiązań.
+Ważnym aspektem badań nad metodami planowania jest również ocena ich właściwości w zależności od charakterystyki analizowanego problemu. Rozmiar środowiska, jego struktury przestrzennej oraz przyjętych ograniczeń mogą wpływać na uzyskane wyniki planowania. W przypadku metod stochastycznych dodatkowym czynnikiem wpływającym na rezultaty jest losowy charakter procesu przeszukiwania rozwiązań.~\cite{moll2015}
 
 Z  tego względu porównanie algorytmów nie powinno ograniczać się do oceny pojedynczego rozwiązania uzyskanego w wybranym scenariuszu. Najważniejsze jest opracowanie odpowiedniej metodyki eksperymentalnej, umożliwiającej przeprowadzenie powtarzalnych badań oraz analizę wyników. Dla powtarzalności wyników trzeba zapewnić porównywalne wykonania eksperymentów, w szczególnosci w zakresie danych wejściowych, kryteriów oceny oraz ograniczeń obliczeniowych.
 
@@ -557,10 +563,29 @@ Przedmiotem pracy jest analiza metod planowania trajektorii bezzałogowych statk
 Realizacja badań wymaga opracowania środowiska eksperymentalnego umożliwiającego modelowanie przestrzeni, wykonywanie algorytmów planowania oraz gromadzenie i analizowanie wyników. Opracowane środowisko będzie stanowiło narzędzie badawcze pozwalające na ocenę poszczególnych metod w ujednoliconych warunkach, a uzyskane rezultaty posłużą do sformułowania wniosków dotyczących ich właściwości, możliwości zastosowania oraz ograniczeń.
 
 \section{Cel pracy}
+Celem pracy jest opracowanie oraz weryfikacja przydatności wybranych metod planowania trajektorii bezzałogowych statków powietrznych (ang. Unmanned Aerial Vechicle - UAV) w środowisku charakteryzującym się występowaniem aktywnych zagrożeń. W ramach pracy analizowana jest zdolność poszczególnych metod do rozwiązywania problemów planowania w niejednorodnej przestrzeni, której właściwości reprezentowane są za pomocą modeli numerycznych.
 
-Głownym celem pracy jest opracowanie, stworzenie środowiska badawczego i analiza porównawcza wybranych metod planowania trajektorii bezzałogowych statków powietrznych w środowisku aktywnych zagrożeń, z uwzględnieniem wielu kryteriów oceny rozwiązania oraz ograniczeń obliczeniowych.
+Głównym przedmiotem badań jest określenie zależności pomiędzy zastosowaną metodą planowania, charakterystyką środowiska oraz jakością uzyskiwanych rozwiązań. Analizie podlega również wpływ przyjętych kryteriów oceny, parametrów algorytmów oraz dostępnych zasobów obliczeniowych na przebieg procesu planowania. 
 
-Podczas realizacji gł
+\subsection{Zakres badań nad metodami planowania trajektorii}
+
+Przedmiotem badań jest analiza metod planowania trajektorii wykorzystujących odmienne mechanizmy reprezentacji problemu oraz przeszukiwania przestrzeni rozwiązań. Zakres rozwiązań obejmuje metody heurystyczne i metaheurystyczne, klasyczne metody algorytmiczne, a także wykorzystania podejścia hybrydowego łączącego właściwości różnych metod optymalizacji.
+
+Przeprowadzone badania mają na celu nie tylko porównanie skuteczności poszczególnych metod, lecz również identyfikację ich ograniczeń oraz określenie zależności pomiędzy charakterystyką problemu a właściwościami zastosowanego podejścia algorytmicznego.
+
+\subsection{Opracowanie środowiska eksperymentalnego}
+Do weryfikacji postawionej tezy jest wymagane opracowania środowiska eksperymentalnego, zapewniającego możliwość przeprowadzenia powtarzalnych badań obliczeniowych w kontrolowanych warunkach. Zróżnicowane metody planowania uzasadniają konieczność stworzenia jednolitego środowiska badawczego, umożliwiającego ich porównanie na podstawie wspólnego zbioru danych wejściowych i kryteriów oceny.
+
+Projektowane środowisko jest stworzone modułowo, co umożliwia na niezależne rozwijanie komponentów systemu. Istotnym założeniem projektowym jest możliwość rozszerzania środowiska o kolejne metody analizy bez konieczności wprowadzania znaczących zmian w podstawę systemu.
+
+Opracowany system ma umożliwiać generowanie i konfigurację scenariuszy badawczych, wykonywanie algorytmów planowania oraz rejestrowanie danych dotyczących przebiegu procesu optymalizacji. Integralnym elementem środowiska jest również warstwa analityczna, odpowiedzialna za przetwarzanie zgromadzonych danych, wizualizację rozwiązań oraz ilościową ocenę właściwości poszczególnych metod.
+
+\section{Teza}
+Autor zakłada, że właściwości metod planowania trajektorii bezzałogowych statków powietrznych w niejednorodnym środowisku przestrzennym są uzależnione zarówno od mechanizmu działania zastosowanego algorytmu, jak i sposobu reprezentacji problemu oraz przyjętych kryteriów optymalizacji.
+
+Postuluje się, że nie istnieje jedna metoda planowania, która w całym zakresie rozpatrywanych scenariuszy badawczych zapenwia najlepsze rezultaty jednocześnie pod względem jakości rozwiązania, czasu obliczeniowego oraz powtarzalności wyników. Poszczególne podejścia algorytmiczne wykazują odmienne właściwości, których znaczenie zmienia się wraz z charakterystyką środowiska i warunkami prowadzenia procesu planowania.
+
+Weryfikacja postawionej tezy opiera się na przeprowadzeniu analizy porównawczej wybranych metod w ujednoliconych warunkach eksperymentalnych. Uzyskane wyniki stanowić będą podstawę do określenia zależności pomiędzy właściwościami analizowanych algorytmów a charakterystyką rozpatrywanych problemów oraz oceny ograniczeń poszczególnych podejść.
 
 % TODO
 \chapter{[Tytuł rozdziału]}  % Analiza tematu

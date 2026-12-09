@@ -1,5 +1,5 @@
 % $ biblatex auxiliary file $
-% $ biblatex bbl format version 3.3 $
+% $ biblatex bbl format version 3.2 $
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
@@ -16,142 +16,285 @@
   {}
 \endgroup
 
-\datalist[entry]{nty/global//global/global/global}
-  \entry{bib:internet}{online}{}{}
-    \name{author}{2}{}{%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
+\datalist[entry]{nty/global//global/global}
+  \entry{faaRadar}{online}{}
+    \name{author}{1}{}{%
+      {{hash=F}{%
+         family={{Federal Aviation Administration}},
+         familyi={F\bibinitperiod},
       }}%
     }
-    \strng{namehash}{NINI1}
-    \strng{fullhash}{NINI1}
+    \strng{namehash}{F1}
+    \strng{fullhash}{F1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{sortinit}{N}
-    \field{sortinithash}{N}
-    \field{title}{Tytuł strony internetowej}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \field{title}{Pilot/Controller Glossary: {RADAR}}
     \verb{url}
-    \verb http://gdzies/w/internecie/internet.html
+    \verb https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary
+    \verb -r.html
     \endverb
-    \field{year}{2021}
-    \field{urlday}{30}
-    \field{urlmonth}{09}
-    \field{urlyear}{2021}
+    \field{urlday}{09}
+    \field{urlmonth}{12}
+    \field{urlyear}{2026}
   \endentry
 
-  \entry{bib:konferencja}{inproceedings}{}{}
-    \name{author}{3}{}{%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
+  \entry{ferguson2006}{article}{}
+    \name{author}{2}{}{%
+      {{hash=FD}{%
+         family={Ferguson},
+         familyi={F\bibinitperiod},
+         given={Dave},
+         giveni={D\bibinitperiod},
       }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
+      {{hash=SA}{%
+         family={Stentz},
+         familyi={S\bibinitperiod},
+         given={Anthony},
+         giveni={A\bibinitperiod},
       }}%
     }
-    \strng{namehash}{NININI1}
-    \strng{fullhash}{NININI1}
+    \strng{namehash}{FDSA1}
+    \strng{fullhash}{FDSA1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{sortinit}{N}
-    \field{sortinithash}{N}
-    \field{booktitle}{Nazwa konferecji}
-    \field{pages}{5346\bibrangedash 5349}
-    \field{title}{Tytuł artykułu konferencyjnego}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \verb{doi}
+    \verb 10.1002/rob.20109
+    \endverb
+    \field{number}{2}
+    \field{title}{Using interpolation to improve path planning: The {Field D*} algorithm}
+    \field{volume}{23}
+    \field{journaltitle}{Journal of Field Robotics}
     \field{year}{2006}
   \endentry
 
-  \entry{bib:artykul}{article}{}{}
-    \name{author}{3}{}{%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{NININI1}
-    \strng{fullhash}{NININI1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{sortinit}{N}
-    \field{sortinithash}{N}
-    \field{number}{8}
-    \field{pages}{1092\bibrangedash 1113}
-    \field{title}{Tytuł artykułu w czasopiśmie}
-    \field{volume}{157}
-    \field{journaltitle}{Tytuł czasopisma}
-    \field{year}{2016}
-  \endentry
-
-  \entry{bib:ksiazka}{book}{}{}
-    \name{author}{3}{}{%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
-      }}%
-      {{hash=NI}{%
-         family={Nazwisko},
-         familyi={N\bibinitperiod},
-         given={Imię},
-         giveni={I\bibinitperiod},
+  \entry{lavalle2006}{book}{}
+    \name{author}{1}{}{%
+      {{hash=LSM}{%
+         family={LaValle},
+         familyi={L\bibinitperiod},
+         given={Steven\bibnamedelima M.},
+         giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
       }}%
     }
     \list{publisher}{1}{%
-      {Wydawnictwo}%
+      {Cambridge University Press}%
     }
-    \strng{namehash}{NININI1}
-    \strng{fullhash}{NININI1}
+    \strng{namehash}{LSM1}
+    \strng{fullhash}{LSM1}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
-    \field{sortinit}{N}
-    \field{sortinithash}{N}
-    \field{isbn}{83-204-3229-9-434}
-    \field{title}{Tytuł książki}
-    \list{location}{1}{%
-      {Warszawa}%
+    \field{sortinit}{L}
+    \field{sortinithash}{L}
+    \verb{doi}
+    \verb 10.1017/CBO9780511546877
+    \endverb
+    \field{title}{Planning Algorithms}
+    \field{year}{2006}
+  \endentry
+
+  \entry{moll2015}{article}{}
+    \name{author}{3}{}{%
+      {{hash=MM}{%
+         family={Moll},
+         familyi={M\bibinitperiod},
+         given={Mark},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=SIA}{%
+         family={{\c S}ucan},
+         familyi={{\c S}\bibinitperiod},
+         given={Ioan\bibnamedelima A.},
+         giveni={I\bibinitperiod\bibinitdelim A\bibinitperiod},
+      }}%
+      {{hash=KLE}{%
+         family={Kavraki},
+         familyi={K\bibinitperiod},
+         given={Lydia\bibnamedelima E.},
+         giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
+      }}%
     }
-    \field{year}{2017}
+    \strng{namehash}{MMSIAKLE1}
+    \strng{fullhash}{MMSIAKLE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{M}
+    \field{sortinithash}{M}
+    \verb{doi}
+    \verb 10.1109/MRA.2015.2448276
+    \endverb
+    \field{number}{3}
+    \field{title}{Benchmarking Motion Planning Algorithms: An Extensible Infrastructure for Analysis and Visualization}
+    \field{volume}{22}
+    \field{journaltitle}{IEEE Robotics \& Automation Magazine}
+    \field{year}{2015}
+  \endentry
+
+  \entry{primatesta2020}{article}{}
+    \name{author}{3}{}{%
+      {{hash=PS}{%
+         family={Primatesta},
+         familyi={P\bibinitperiod},
+         given={Stefano},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=RA}{%
+         family={Rizzo},
+         familyi={R\bibinitperiod},
+         given={Alessandro},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=lCHA}{%
+         prefix={la},
+         prefixi={l\bibinitperiod},
+         family={Cour-Harbo},
+         familyi={C\bibinithyphendelim H\bibinitperiod},
+         given={Anders},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{PSRACHAl1}
+    \strng{fullhash}{PSRACHAl1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{P}
+    \field{sortinithash}{P}
+    \verb{doi}
+    \verb 10.1007/s10846-019-01015-z
+    \endverb
+    \field{title}{Ground Risk Map for Unmanned Aircraft in Urban Environments}
+    \field{volume}{97}
+    \field{journaltitle}{Journal of Intelligent \& Robotic Systems}
+    \field{year}{2020}
+  \endentry
+
+  \entry{shakhatreh2019}{article}{}
+    \name{author}{9}{}{%
+      {{hash=SH}{%
+         family={Shakhatreh},
+         familyi={S\bibinitperiod},
+         given={Hazim},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=SAH}{%
+         family={Sawalmeh},
+         familyi={S\bibinitperiod},
+         given={Ahmad\bibnamedelima H.},
+         giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+      {{hash=AFA}{%
+         family={Al-Fuqaha},
+         familyi={A\bibinithyphendelim F\bibinitperiod},
+         given={Ala},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=DZ}{%
+         family={Dou},
+         familyi={D\bibinitperiod},
+         given={Zuochao},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=AE}{%
+         family={Almaita},
+         familyi={A\bibinitperiod},
+         given={Eyad},
+         giveni={E\bibinitperiod},
+      }}%
+      {{hash=KI}{%
+         family={Khalil},
+         familyi={K\bibinitperiod},
+         given={Issa},
+         giveni={I\bibinitperiod},
+      }}%
+      {{hash=ONS}{%
+         family={Othman},
+         familyi={O\bibinitperiod},
+         given={Noor\bibnamedelima Shamsiah},
+         giveni={N\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=KA}{%
+         family={Khreishah},
+         familyi={K\bibinitperiod},
+         given={Abdallah},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=GM}{%
+         family={Guizani},
+         familyi={G\bibinitperiod},
+         given={Mohsen},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SH+1}
+    \strng{fullhash}{SHSAHAFADZAEKIONSKAGM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \verb{doi}
+    \verb 10.1109/ACCESS.2019.2909530
+    \endverb
+    \field{title}{Unmanned Aerial Vehicles ({UAVs}): A Survey on Civil Applications and Key Research Challenges}
+    \field{volume}{7}
+    \field{journaltitle}{IEEE Access}
+    \field{year}{2019}
+  \endentry
+
+  \entry{stolaroff2018}{article}{}
+    \name{author}{6}{}{%
+      {{hash=SJK}{%
+         family={Stolaroff},
+         familyi={S\bibinitperiod},
+         given={Joshuah\bibnamedelima K.},
+         giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+      }}%
+      {{hash=SC}{%
+         family={Samaras},
+         familyi={S\bibinitperiod},
+         given={Constantine},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=OER}{%
+         family={O'Neill},
+         familyi={O\bibinitperiod},
+         given={Emma\bibnamedelima R.},
+         giveni={E\bibinitperiod\bibinitdelim R\bibinitperiod},
+      }}%
+      {{hash=LA}{%
+         family={Lubers},
+         familyi={L\bibinitperiod},
+         given={Alia},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=MAS}{%
+         family={Mitchell},
+         familyi={M\bibinitperiod},
+         given={Alexandra\bibnamedelima S.},
+         giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=CD}{%
+         family={Ceperley},
+         familyi={C\bibinitperiod},
+         given={Daniel},
+         giveni={D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SJK+1}
+    \strng{fullhash}{SJKSCOERLAMASCD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \verb{doi}
+    \verb 10.1038/s41467-017-02411-5
+    \endverb
+    \field{title}{Energy use and life cycle greenhouse gas emissions of drones for commercial package delivery}
+    \field{volume}{9}
+    \field{journaltitle}{Nature Communications}
+    \field{year}{2018}
   \endentry
 \enddatalist
 \endinput
