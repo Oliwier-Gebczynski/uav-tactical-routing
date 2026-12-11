@@ -1,16 +1,16 @@
 # Fdb version 4
-["bibtex main"] 1796844582.3386 "main.aux" "main.bbl" "main" 1796845183.74948 0
+["bibtex main"] 1796979990.25758 "main.aux" "main.bbl" "main" 1796979991.94669 0
   "./biblio.bib" 1796833701.99933 2321 0945f507258cbd3c644d5edb943d5871 ""
-  "./main-blx.bib" 1796845183.30602 343 08ea039808cc40771e895c77a88c27bf ""
+  "./main-blx.bib" 1796979991.57052 343 08ea039808cc40771e895c77a88c27bf ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/biblatex/biblatex.bst" 1678141846 65484 b7949c47a88ed6dca66ebc7a04577312 ""
-  "main.aux" 1796845183.29602 5688 99d0f76fd700e6fe0f8af4e2aac621e3 "pdflatex"
+  "main.aux" 1796979991.56152 5759 6cceb25d127f51136592a8b7f94f5397 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796845181.91175 "/home/opg/Documents/Github/uav-tactical-routing/docs/latex/main.tex" "main.pdf" "main" 1796845183.74967 0
+["pdflatex"] 1796979990.363 "/home/opg/Documents/Github/uav-tactical-routing/docs/latex/main.tex" "main.pdf" "main" 1796979991.94686 0
   "/etc/texmf/web2c/texmf.cnf" 1795972127.41468 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/opg/Documents/Github/uav-tactical-routing/docs/latex/main.tex" 1796845181.72601 39593 3c003822a9a25f1762cd51249d7ba29a ""
+  "/home/opg/Documents/Github/uav-tactical-routing/docs/latex/main.tex" 1796979988.48446 45618 a7bcfc6f9ecd26ef8a3081cff0249f2f ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1200.tfm" 1136768653 3584 f80ddd985bd00e29e9a6047ebd9d4781 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm" 1246382020 916 f87d7c45f9c908e672703b83b72241a3 ""
@@ -280,14 +280,14 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1795972143.04683 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1795972221 8216016 99333ce01e9d078487678da49ad38d52 ""
-  "main.aux" 1796845183.29602 5688 99d0f76fd700e6fe0f8af4e2aac621e3 "pdflatex"
-  "main.bbl" 1796844582.44506 8422 c7ab8122b76533d18ae903a147d55f9f "bibtex main"
-  "main.lof" 1796845183.30805 589 02459f5af56ef2e573379c38e79f0cf7 "pdflatex"
-  "main.lot" 1796845183.30805 584 5e5d1814bdefa4c810f1e3e1ebd35f81 "pdflatex"
-  "main.out" 1796845183.30502 2716 477b2388686eebe017f828a9159fa49f "pdflatex"
-  "main.run.xml" 1796845183.30805 2613 9b8e402d780fb101e4eb3e0772fc95eb "pdflatex"
-  "main.tex" 1796845181.72601 39593 3c003822a9a25f1762cd51249d7ba29a ""
-  "main.toc" 1796845183.30805 1645 c5fe6c09bb23f2675ae0901343245cf4 "pdflatex"
+  "main.aux" 1796979991.56152 5759 6cceb25d127f51136592a8b7f94f5397 "pdflatex"
+  "main.bbl" 1796979990.3575 8422 c7ab8122b76533d18ae903a147d55f9f "bibtex main"
+  "main.lof" 1796979991.57224 590 ace3403bfd48dc9167ffb6ddfce2afa6 "pdflatex"
+  "main.lot" 1796979991.57224 584 8020c743ff48ad54b6cf7f5ee2c02115 "pdflatex"
+  "main.out" 1796979991.56952 2679 090cffa7d198e3b4238a44085b679f43 "pdflatex"
+  "main.run.xml" 1796979991.57224 2613 9b8e402d780fb101e4eb3e0772fc95eb "pdflatex"
+  "main.tex" 1796979988.48446 45618 a7bcfc6f9ecd26ef8a3081cff0249f2f ""
+  "main.toc" 1796979991.57224 1673 cabc0b3d71dd465e7c2afaeae374f22c "pdflatex"
   "politechnika_sl_logo_bw_pion_pl.pdf" 1678798129 22633 c6320640bafa38d406e62eed6fafdfbd ""
   (generated)
   "main-blx.bib"

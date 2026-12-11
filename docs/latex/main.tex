@@ -567,19 +567,6 @@ Celem pracy jest opracowanie oraz weryfikacja przydatności wybranych metod plan
 
 Głównym przedmiotem badań jest określenie zależności pomiędzy zastosowaną metodą planowania, charakterystyką środowiska oraz jakością uzyskiwanych rozwiązań. Analizie podlega również wpływ przyjętych kryteriów oceny, parametrów algorytmów oraz dostępnych zasobów obliczeniowych na przebieg procesu planowania. 
 
-\subsection{Zakres badań nad metodami planowania trajektorii}
-
-Przedmiotem badań jest analiza metod planowania trajektorii wykorzystujących odmienne mechanizmy reprezentacji problemu oraz przeszukiwania przestrzeni rozwiązań. Zakres rozwiązań obejmuje metody heurystyczne i metaheurystyczne, klasyczne metody algorytmiczne, a także wykorzystania podejścia hybrydowego łączącego właściwości różnych metod optymalizacji.
-
-Przeprowadzone badania mają na celu nie tylko porównanie skuteczności poszczególnych metod, lecz również identyfikację ich ograniczeń oraz określenie zależności pomiędzy charakterystyką problemu a właściwościami zastosowanego podejścia algorytmicznego.
-
-\subsection{Opracowanie środowiska eksperymentalnego}
-Do weryfikacji postawionej tezy jest wymagane opracowania środowiska eksperymentalnego, zapewniającego możliwość przeprowadzenia powtarzalnych badań obliczeniowych w kontrolowanych warunkach. Zróżnicowane metody planowania uzasadniają konieczność stworzenia jednolitego środowiska badawczego, umożliwiającego ich porównanie na podstawie wspólnego zbioru danych wejściowych i kryteriów oceny.
-
-Projektowane środowisko jest stworzone modułowo, co umożliwia na niezależne rozwijanie komponentów systemu. Istotnym założeniem projektowym jest możliwość rozszerzania środowiska o kolejne metody analizy bez konieczności wprowadzania znaczących zmian w podstawę systemu.
-
-Opracowany system ma umożliwiać generowanie i konfigurację scenariuszy badawczych, wykonywanie algorytmów planowania oraz rejestrowanie danych dotyczących przebiegu procesu optymalizacji. Integralnym elementem środowiska jest również warstwa analityczna, odpowiedzialna za przetwarzanie zgromadzonych danych, wizualizację rozwiązań oraz ilościową ocenę właściwości poszczególnych metod.
-
 \section{Teza}
 Autor zakłada, że właściwości metod planowania trajektorii bezzałogowych statków powietrznych w niejednorodnym środowisku przestrzennym są uzależnione zarówno od mechanizmu działania zastosowanego algorytmu, jak i sposobu reprezentacji problemu oraz przyjętych kryteriów optymalizacji.
 
@@ -587,6 +574,46 @@ Postuluje się, że nie istnieje jedna metoda planowania, która w całym zakres
 
 Weryfikacja postawionej tezy opiera się na przeprowadzeniu analizy porównawczej wybranych metod w ujednoliconych warunkach eksperymentalnych. Uzyskane wyniki stanowić będą podstawę do określenia zależności pomiędzy właściwościami analizowanych algorytmów a charakterystyką rozpatrywanych problemów oraz oceny ograniczeń poszczególnych podejść.
 
+\section{Osadzenie w dziedzinie}
+Problematyka badawcza niniejszej pracy ma charakter interdyscyplinarny, łączący obszary współczesnej informatyki oraz nauk inżynieryjno-technicznych. Główny kierunek rozważań osadzony jest w obszarze optymalizacji matematycznej, algorytmiki oraz sztucznej inteligencji (ang. Artificial Intelligence – AI), z szczególnym uwzględnieniem metod przeszukiwania przestrzeni rozwiązań i inteligencji obliczeniowej (ang. Computational Intelligence - CI).
+
+Wyznaczanie trajektorii bezzałogowych statków powietrznych wpisuje się w obszar robotyki mobilnej oraz autonomicznych systemów planowania ruchu. Algorytmiczne podejście rozpatrywanego problemu, obejmuje definiowanie funkcji celu, ograniczeń oraz zbioru dopuszczalnych rozwiązań, czerpie z zagadnień badań operacyjnych, teorii grafów oraz matematyki stosowanej.
+
+Środowisko symulacyjne oraz przetwarzanie jego informacji zawiera właściwości związane z obszarem goinformatyki i systemów informacji geograficznej. Charakterystyka przestrzeni powietrznej oraz ograniczeń wynikających z realizacji operacji lotniczych nawiązuje natomiast do zagadnień inżynierii lotniczej i autonomicznych systemów bezzałogowych.
+
+Następnym obszarem jest nauka o danych (ang. Data Science) oraz statystyki matematycznej. Natomiast zagadnienia związane z implementacją modułowego środowiska obliczeniowego, automatyzacją eksperymentów oraz wizualizacją wyników traktowane są jako element inżynierii oprogramowania i modelowania komputerowego.
+
+\section{Zakres merytoryczny i technologiczny}
+Zakres merytoryczny koncentruje się wokół problematyki autonomicznego planowania ruchu bezzałogowych statków powietrznych oraz wykorzystania metod optymalizacyjnych w środowiskach charakteryzujących się niejednorodnością przestrzenną. Przedmiotem badań jest ocena właściwości różnych podejść algorytmicznych jako narzędzi slużących do rozwiącywania problemów planowania onejmujących wiele kryteriów oceny.
+
+Przedmiotem badań jest analiza metod planowania trajektorii wykorzystujących odmienne mechanizmy reprezentacji problemu oraz przeszukiwania przestrzeni rozwiązań. Zakres rozwiązań obejmuje metody heurystyczne i metaheurystyczne, klasyczne metody algorytmiczne, a także wykorzystania podejścia hybrydowego łączącego właściwości różnych metod optymalizacji.
+
+Przeprowadzone badania mają na celu nie tylko porównanie skuteczności poszczególnych metod, lecz również identyfikację ich ograniczeń oraz określenie zależności pomiędzy charakterystyką problemu a właściwościami zastosowanego podejścia algorytmicznego.
+
+Dodatkowym obszarem merytorycznym jest charakterystyka bezzałogowych statków powietrznych, obejmująca ich klasyfikację, właściwości konstrukcyjne, możliwości techbiczne oraz ograniczenia związane z realizacją lotu. Omówione zostaną również zagadniania dotyczące autonomicznych systemów planowania misji oraz specyfiki funkcjonowania platform bezzałogowych w złożonej przestrzeni powietrznej.
+
+Do weryfikacji postawionej tezy jest wymagane także opracowania środowiska eksperymentalnego, zapewniającego możliwość przeprowadzenia powtarzalnych badań obliczeniowych w kontrolowanych warunkach. Zróżnicowane metody planowania uzasadniają konieczność stworzenia jednolitego środowiska badawczego, umożliwiającego ich porównanie na podstawie wspólnego zbioru danych wejściowych i kryteriów oceny.
+
+Projektowane środowisko jest stworzone modułowo, co umożliwia na niezależne rozwijanie komponentów systemu. Istotnym założeniem projektowym jest możliwość rozszerzania środowiska o kolejne metody analizy bez konieczności wprowadzania znaczących zmian w podstawę systemu. Główna warstwa obliczeniowa realizowana jest z wykorzystaniem języka programowania C++, natomiast przetwarzanie danych, analiza wyników oraz ich wizualizacja wykonywane są z wykorzystaniem języka Python. Wymiana informacji pomiędzy poszczególnymi komponentami systemu odbywa się za pośrednictwem ustrukturyzowanych formatów danych, umożliwiających niezależne rozwijanie poszczególnych modułów.
+
+Opracowany system ma umożliwiać generowanie i konfigurację scenariuszy badawczych, wykonywanie algorytmów planowania oraz rejestrowanie danych dotyczących przebiegu procesu optymalizacji. Integralnym elementem środowiska jest również warstwa analityczna, odpowiedzialna za przetwarzanie zgromadzonych danych, wizualizację rozwiązań oraz ilościową ocenę właściwości poszczególnych metod.
+
+Z podstawowego zakresu badawczego wyłączono również szczegółowe modelowanie propagacji fal elektromagnetycznych, przetwarzania sygnałów radiolokacyjnych oraz fizycznych mechanizmów działania rzeczywistych systemów nadzoru przestrzeni powietrznej. Przyjęcie abstrakcyjnego modelu środowiska umożliwia skoncentrowanie badań na właściwościach metod obliczeniowych oraz ograniczenie wpływu czynników niezwiązanych bezpośrednio z procesem optymalizacji.
+
+Badania prowadzone są w środowisku symulacyjnym, umożliwiającym kontrolowanie warunków eksperymentalnych oraz odtwarzanie poszczególnych scenariuszy. Zastosowanie takiego podejścia pozwala na systematyczne gromadzenie danych oraz przeprowadzenie analizy statystycznej uzyskiwanych rezultatów. Wnioski wynikające z przeprowadzonych badań odnoszą się do przyjętych modeli i założeń eksperymentalnych.
+
+\section{Zawartość pracy}
+Niniejsza praca składa się z pięciu rozdziałów, poniżej przedstawiono krótki opis zawartości każdego z nich:
+
+- Wstęp – W rozdziale przedstawiono wprowadzenie do problematyki planowania trajektorii bezzałogowych statków powietrznych w środowisku aktywnych zagrożeń. Określono podstawowe założenia badawcze, cel pracy oraz sformułowano tezę. Przedstawiono również osadzenie problematyki w dziedzinie naukowej oraz zakres merytoryczny i technologiczny pracy.
+
+- Analiza tematu – Rozdział przedstawia przegląd literatury naukowej oraz szczegółową analizę zagadnień związanych z bezzałogowymi statkami powietrznymi, charakterystyką przestrzeni powietrznej oraz metodami reprezentacji środowiska. Omówiono w nim problematykę planowania ruchu, matematyczne podstawy optymalizacji oraz klasyfikację metod planowania trajektorii. Przedstawiono również istniejące rozwiązania oraz ich właściwości i ograniczenia.
+
+- Przedmiot pracy – W rozdziale szczegółowo opisano przyjęte założenia projektowe i badawcze, matematyczne sformułowanie problemu oraz sposób reprezentacji środowiska. Rozdział stanowi również dokumentację architektury autorskiego środowiska eksperymentalnego, zastosowanych technologii oraz zaimplementowanych metod planowania. Omówiono w nim sposób konfiguracji eksperymentów, przetwarzania danych oraz wizualizacji uzyskiwanych wyników.
+
+- Badania – Rozdział poświęcony jest empirycznej weryfikacji właściwości analizowanych metod planowania. Przedstawiono metodykę prowadzenia eksperymentów, charakterystykę scenariuszy badawczych oraz przyjęte kryteria oceny. Rozdział obejmuje analizę statystyczną i porównawczą uzyskiwanych wyników, ze szczególnym uwzględnieniem jakości rozwiązań, kosztu obliczeniowego, skalowalności oraz powtarzalności rezultatów. Na podstawie przeprowadzonych eksperymentów dokonano weryfikacji postawionej tezy badawczej.
+
+- Podsumowanie i wnioski – Ostatni rozdział stanowi podsumowanie zrealizowanej pracy oraz przeprowadzonych badań. Przedstawiono w nim wnioski dotyczące właściwości analizowanych metod planowania, ograniczeń przyjętych modeli oraz możliwości wykorzystania opracowanego środowiska eksperymentalnego. Określono również potencjalne kierunki dalszego rozwoju systemu i rozszerzenia prowadzonych badań.
 % TODO
 \chapter{[Tytuł rozdziału]}  % Analiza tematu
 % 
